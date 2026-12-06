@@ -1,9 +1,15 @@
 
 /** @type {import('next').NextConfig} */
+
+const isGitHubPages = process.env.GITHUB_ACTIONS === "true";
+
 const nextConfig = {
   output: "export",
-  basePath: "/Portfolio",
+
+  ...(isGitHubPages ? { basePath: "/Portfolio" } : {}),
+
   trailingSlash: true,
+
   images: {
     unoptimized: true,
   },
