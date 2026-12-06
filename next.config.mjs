@@ -1,8 +1,12 @@
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  reactStrictMode: true,
-  poweredByHeader: false,
-  images: { formats: ["image/avif", "image/webp"] },
-  experimental: { optimizePackageImports: ["lucide-react", "framer-motion", "recharts"] },
+  output: "export",
+  basePath: "/Portfolio",
+  trailingSlash: true,
+  images: {
+    unoptimized: true,
+  },
 };
+
 export default nextConfig;
