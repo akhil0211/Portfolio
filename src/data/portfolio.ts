@@ -66,9 +66,11 @@ export const site = {
   locale: "en_IN",
 };
 
+const publicBasePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 export const profile = {
   fullName: "Akhil Yuvraj",
-  photo: "/images/profile.jpg",
+  photo: `${publicBasePath}/images/profile.jpg`,
   photoAlt: "Portrait of Akhil Yuvraj in a charcoal suit and black tie",
   mbaProgram: "MBA — Lovely Professional University",
   specialization: "Finance & Marketing",
@@ -112,8 +114,8 @@ export const contact = {
   email: "akhilyuvraj11aug@gmail.com",
   phone: "+91 8210272434",
   location: "Azamgarh, Uttar Pradesh, India",
-  resume: "/Akhil-Yuvraj-Resume.pdf",
-  resumeDocx: "/Akhil-Yuvraj-Resume.docx",
+  resume: `${publicBasePath}/Akhil-Yuvraj-Resume.pdf`,
+  resumeDocx: `${publicBasePath}/Akhil-Yuvraj-Resume.docx`,
   formHeadline: "Let's Build Something Meaningful Together.",
 };
 
